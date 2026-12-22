@@ -8,12 +8,15 @@
   <style>
     /* Tokens: the only place this page writes a color or size (ENGINEERING_STANDARDS). */
     :root {
-      /* Brand palette: flashai-bird-docs docs/04-ux-ui/BRAND.md (cream, navy, blue). */
-      --page: #fff9ef; --card: #ffffff; --line: #e4e6f0; --ink: #1d2338; --heading: #0d2394; --link: #0739bd; --muted: #555b6e;
+      /* App UI palette (same values as assets/site.css; docs BRAND.md, website colors). */
+      --page: #fbfaf6; --card: #ffffff; --line: #e2e3e8; --ink: #18294b; --heading: #18294b; --link: #0739bd; --muted: #59617a;
       --radius: 18px; --pad-page: 40px 20px; --pad-card: 36px; --pad-page-small: 16px 10px; --pad-card-small: 24px 18px;
       --space-section: 32px; --column: 760px; --fs-h2: 1.2rem; --fs-meta: .95rem;
     }
-    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--page); color: var(--ink); }
+    @media (prefers-color-scheme: dark) {
+      :root { --page: #121c33; --card: #1d2a46; --line: #35425f; --ink: #f7f8ff; --heading: #f7f8ff; --link: #adbeff; --muted: #bfcae0; }
+    }
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--page); color: var(--ink); }
     body { margin: 0; padding: var(--pad-page); }
     main { max-width: var(--column); margin: 0 auto; padding: var(--pad-card); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); line-height: 1.65; }
     h1, h2 { color: var(--heading); line-height: 1.25; }
